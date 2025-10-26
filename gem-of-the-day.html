@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gemara - Gema do Dia</title>
+    <style>
+        /* Importing the Google Fonts we chose */
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@600&family=Roboto:wght@400;700&display=swap');
+
+        /* Basic setup for the page */
+        body {
+            margin: 0;
+            font-family: 'Roboto', sans-serif;
+            background-color: #1a1a2e; /* Dark, sophisticated navy blue */
+            color: #FFFFFF;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            text-align: center;
+        }
+
+        /* The main container for the feature */
+        .gem-of-the-day-container {
+            max-width: 90%;
+            padding: 20px;
+            animation: fadeIn 1.5s ease-in-out;
+        }
+
+        /* The stunning image of the gem */
+        .gem-image {
+            width: 150px; /* Example size, can be adjusted */
+            height: 150px;
+            object-fit: cover;
+            border-radius: 50%; /* Circular image for elegance */
+            border: 3px solid #00BFFF; /* Electric blue accent */
+            margin-bottom: 20px;
+            box-shadow: 0 0 25px rgba(0, 191, 255, 0.7);
+        }
+
+        /* The main greeting and gem name */
+        .greeting {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.8em;
+            margin: 10px 0;
+        }
+
+        /* The descriptive quote */
+        .quote {
+            font-style: italic;
+            font-size: 1em;
+            color: #E0E0E0;
+            margin: 20px 0;
+        }
+
+        /* The main action button */
+        .explore-button {
+            background-color: #00BFFF; /* Electric blue */
+            color: #FFFFFF;
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.1em;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 50px; /* Modern pill shape */
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+            margin-top: 20px;
+            text-decoration: none; /* For the link */
+            display: inline-block;
+        }
+
+        .explore-button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 20px rgba(0, 191, 255, 0.5);
+        }
+
+        /* The dismiss link */
+        .dismiss-link {
+            display: block;
+            margin-top: 25px;
+            color: #A0A0A0;
+            text-decoration: none;
+            font-size: 0.9em;
+        }
+        
+        /* Fade-in animation */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: scale(0.95); }
+            to { opacity: 1; transform: scale(1); }
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="gem-of-the-day-container">
+        <!-- Placeholder for the gem image -->
+        <img src="https://i.imgur.com/O6pZ1gG.jpeg" alt="Gema do Dia" class="gem-image">
+        
+        <h1 class="greeting">Bom dia, Sr. José Paes Leme.</h1>
+        <p class="greeting" style="font-size: 1.4em;">A gema de hoje é a <strong>Opala de Fogo</strong>.</p>
+        
+        <p class="quote">"Uma chama do coração da Terra, famosa por sua cor vibrante que dança como o fogo."</p>
+        
+        <a href="gem-profile.html?gem=Fire_Opal" class="explore-button">Explorar a Gema</a>
+        
+        <a href="index.html" class="dismiss-link">Dispensar por agora</a>
+    </div>
+
+</body>
+</html>

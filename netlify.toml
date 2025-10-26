@@ -1,0 +1,14 @@
+[build]
+  # Base directory to change to before starting build
+  base = "/"
+  # Directory that contains the deploy-ready HTML files and assets
+  publish = "/"
+  # Build command
+  command = "echo 'Netlify build successful'"
+
+[functions]
+  # Directory where Netlify should look for serverless functions
+  directory = "netlify/functions"
+  # Main function file extension
+  node_bundler = "esbuild"
+
